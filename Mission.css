@@ -1,0 +1,5 @@
+.mission { background: var(--bg-warm); }
+.mini-card { display: flex; gap: 16px; align-items: flex-start; padding: 16px; background: var(--white); border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); margin-bottom: 12px; }
+.mini-num { font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 700; color: var(--primary); line-height: 1; }
+.mini-card h4 { font-size: 0.95rem; margin-bottom: 4px; }
+.mini-card p { font-size: 0.82rem; color: var(--gray); line-height: 1.5; margin: 0; }

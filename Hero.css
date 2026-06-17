@@ -1,0 +1,17 @@
+.hero { position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); overflow: hidden; }
+.hero-overlay { position: absolute; inset: 0; background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'><path fill='%23e85d04' fill-opacity='0.08' d='M0,160L48,176C96,192,192,224,288,213.3C384,203,480,149,576,138.7C672,128,768,160,864,186.7C960,213,1056,235,1152,218.7C1248,203,1344,149,1392,122.7L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z'/></svg>") no-repeat bottom/cover; }
+.hero-content { position: relative; z-index: 2; padding: 0 24px; max-width: 800px; }
+.hero-tag { color: var(--primary); font-size: 0.95rem; font-weight: 500; letter-spacing: 2px; margin-bottom: 20px; }
+.hero-title { font-family: 'Playfair Display', serif; font-size: clamp(2.4rem, 5vw, 3.8rem); color: #fff; line-height: 1.2; margin-bottom: 20px; }
+.hero-highlight { color: var(--primary); }
+.hero-desc { color: rgba(255,255,255,0.7); font-size: 1.05rem; line-height: 1.7; max-width: 600px; margin: 0 auto 36px; }
+.hero-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 48px; }
+.hero-stats { display: flex; gap: 48px; justify-content: center; }
+.stat { text-align: center; color: #fff; }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; color: var(--primary); }
+.stat p { font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-top: 4px; }
+.hero-scroll-hint { position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,0.4); font-size: 0.75rem; text-align: center; animation: bounce 2s infinite; }
+.scroll-arrow { width: 2px; height: 20px; background: rgba(255,255,255,0.3); margin: 8px auto 0; position: relative; }
+.scroll-arrow::after { content: ''; position: absolute; bottom: 0; left: -3px; border: 4px solid transparent; border-top: 5px solid rgba(255,255,255,0.3); }
+@keyframes bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(8px); } }
+@media (max-width: 768px) { .hero-stats { gap: 24px; } .hero-title { font-size: 2rem; } }
